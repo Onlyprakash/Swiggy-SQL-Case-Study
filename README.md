@@ -42,12 +42,6 @@ The case study uses a sample food delivery database consisting of two relational
 4. Calculate revenue, order trends, and customer spending.
 5. Apply advanced SQL concepts to analytical problems.
 
-# 👤 AUTHOR :-
-
-Prakash Kumar (Onlyprakash)  <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/031ef7b6-e6d7-41f6-a3d7-39c63c25c02a" />  GitHub Profile :-  👉  https://github.com/Onlyprakash
-
-<img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/4430fa0f-e96d-41c7-8d62-24486856cd4e" /> Linkedin Profile :- 👉https://www.linkedin.com/in/prakash-kumar-80a10a300
-
 ## ✅ Key Learning Outcomes
 
 Developed practical experience in querying relational databases, performing aggregations, joining multiple tables, using advanced SQL functions, and generating business-oriented reports.
@@ -55,6 +49,14 @@ Developed practical experience in querying relational databases, performing aggr
 ---
 
 **Note:** This is a self-created practice case study using sample data for educational and portfolio purposes. It is not actual Swiggy company data.
+
+
+# 👤 AUTHOR :-
+
+Prakash Kumar (Onlyprakash)  <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/031ef7b6-e6d7-41f6-a3d7-39c63c25c02a" />  GitHub Profile :-  👉  https://github.com/Onlyprakash
+
+<img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/4430fa0f-e96d-41c7-8d62-24486856cd4e" /> Linkedin Profile :- 👉https://www.linkedin.com/in/prakash-kumar-80a10a300
+
 
 
 
