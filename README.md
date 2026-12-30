@@ -1,3 +1,5 @@
-# Swiggy-SQL-Case-Study<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/09da2459-9b76-4a52-a610-32a814c4e1b5" />
+# <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eb8a6752-af12-4c48-a85a-97022bf2d598" />
+Swiggy-SQL-Case-Study
+
 
 
