@@ -1,5 +1,5 @@
-# <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/eb8a6752-af12-4c48-a85a-97022bf2d598" />
-Swiggy-SQL-Case-Study
+# Swiggy-SQL-Case-Study <img width="60" height="60" alt="swiggy-files-updated-prospectus-to-raise-rs-3750-crore" src="https://github.com/user-attachments/assets/c19382db-dcbb-49bb-9ced-d88c3148dd39" />
+
 
 
 
