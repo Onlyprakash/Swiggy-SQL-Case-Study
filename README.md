@@ -1,6 +1,5 @@
 # Swiggy-SQL-Case-Study 💻🔍
 
-# Swiggy SQL Case Study – 100 Practice Queries
 
 ## 📌 Project Overview
 
@@ -46,9 +45,8 @@ The case study uses a sample food delivery database consisting of two relational
 
 Developed practical experience in querying relational databases, performing aggregations, joining multiple tables, using advanced SQL functions, and generating business-oriented reports.
 
----
-
 **Note:** This is a self-created practice case study using sample data for educational and portfolio purposes. It is not actual Swiggy company data.
+
 
 
 # 👤 AUTHOR :-
